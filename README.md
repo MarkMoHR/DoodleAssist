@@ -4,7 +4,9 @@
 
 *DoodleAssist* is an interactive and progressive line art generation system controlled by sketches and prompts, which helps both experts and novices concretize their design intentions or explore possibilities.
 
-<img src='docs/figures/teaser3.png'>
+<img src='docs/figures/progressive_gif/single-character/ex3.gif' height=150>&nbsp;&nbsp;<img src='docs/figures/progressive_gif/single-character/ex7.gif' height=150>
+
+<img src='docs/figures/progressive_gif/animals/ex4.gif' height=150>&nbsp;&nbsp;<img src='docs/figures/progressive_gif/scene/case0.gif' height=150>
 
 ## Outline
 
